@@ -45,17 +45,6 @@
 **Windows（免安装）**：到 [Releases](../../releases) 下载 `Claude-Pet-win-x64.zip`，解压后运行 `Claude Pet.exe`。
 程序没有签名，如果弹出「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。
 
-**从源码运行（Windows / macOS）**，需要 Node.js 18+：
-
-```bash
-git clone https://github.com/<你的用户名>/Claude_Pet.git
-cd Claude_Pet
-npm install
-npm start
-```
-
-打包：`npm run dist:win`（Windows zip，在 Mac / Linux 上也能打）· `npm run dist`（Mac .app）
-
 ### 连接你的 Claude 账号
 
 - 装过并登录过 Claude Code：不用任何设置，打开就能用。
@@ -102,8 +91,6 @@ npm start
 
 **Windows (portable)**: download `Claude-Pet-win-x64.zip` from [Releases](../../releases), unzip, run `Claude Pet.exe`.
 It's unsigned — if SmartScreen appears, click "More info → Run anyway".
-
-**From source** (Node.js 18+): `npm install && npm start`. Build with `npm run dist:win` or `npm run dist`.
 
 ### Connect your Claude account
 
